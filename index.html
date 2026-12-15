@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Insecure</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080a12;color:#e8e7ed;
+ font-family:Arial,"Noto Sans KR",sans-serif;
+}
+:root{--purple:#a879ff;--muted:#9293a5}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+#gate{
+ position:fixed;inset:0;background:#080a12;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;z-index:10;padding:24px;
+}
+.logo{
+ font-size:clamp(32px,8vw,54px);font-weight:800;
+ letter-spacing:-2px;
+ background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);
+ color:transparent;background-clip:text;
+}
+#gate input{
+ margin-top:35px;width:min(320px,90%);
+ padding:15px;background:#111522;border:1px solid #38394c;
+ color:white;text-align:center;outline:none;
+}
+#gate button,.submit{
+ margin-top:12px;padding:13px 28px;
+ background:#a879ff;color:#100d19;border:0;font-weight:bold;
+}
+#gate small{color:#d98a9a;margin-top:12px}
+header{
+ border-bottom:1px solid #292b39;padding:22px 6%;
+ display:flex;justify-content:space-between;align-items:center;
+ gap:15px;flex-wrap:wrap;
+}
+.brand{font-weight:bold;letter-spacing:1px;color:#d7c3ff}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav button{
+ background:none;border:0;color:#aaaaba;font-size:14px;
+}
+nav button:hover{color:white}
+main{max-width:900px;margin:auto;padding:65px 24px;min-height:70vh}
+.page{display:none}
+.page.active{display:block}
+h1{font-size:clamp(36px,8vw,64px);margin:0 0 20px}
+h2{font-size:25px}
+p{line-height:1.9;color:#b5b4c1}
+.welcome{font-size:13px;letter-spacing:5px;color:#b99aff}
+.intro{
+ border-left:2px solid #a879ff;padding:15px 20px;
+ color:#aaaaba;line-height:1.9;
+}
+.notice{
+ border-bottom:1px solid #292b39;padding:22px 0;
+}
+.tag{font-size:11px;color:#b99aff;letter-spacing:2px}
+.date{font-size:12px;color:#77798b}
+label{display:block;margin:22px 0 9px;color:#bdbacb}
+input,textarea,select{
+ width:100%;padding:14px;background:#111522;
+ color:white;border:1px solid #353748;outline:none;
+}
+textarea{min-height:150px;resize:vertical}
+footer{
+ border-top:1px solid #292b39;padding:25px;
+ text-align:center;color:#666879;font-size:12px;
+}
+#done{
+ display:none;position:fixed;inset:0;background:#080a12ee;
+ z-index:20;align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;padding:20px;
+}
+#done strong{font-size:25px;color:#c7a5ff}
+</style>
+</head>
+<body>
+
+<div id="gate">
+ <div class="logo">Daily Insecure</div>
+ <input id="pass" type="password" placeholder="ACCESS PASSWORD">
+ <button onclick="enter()">ENTER</button>
+ <small id="error"></small>
+</div>
+
+<header>
+ <div class="brand">D.I. SYSTEM</div>
+ <nav>
+  <button onclick="show('home')">홈</button>
+  <button onclick="show('about')">조직 소개</button>
+  <button onclick="show('notice')">공지사항</button>
+  <button onclick="show('request')">의뢰하기</button>
+  <button onclick="show('contact')">문의하기</button>
+ </nav>
+</header>
+
+<main>
+ <section id="home" class="page active">
+  <div class="welcome">WELCOME.</div>
+  <h1 class="logo">Daily Insecure</h1>
+  <p>공식 안내 페이지입니다.</p>
+  <div class="intro">
+   필요한 정보는 각 메뉴에서 확인하실 수 있습니다.
+  </div>
+ </section>
+
+ <section id="about" class="page">
+  <div class="tag">ORGANIZATION PROFILE</div>
+  <h1>Daily Insecure</h1>
+  <p>데일리 인시큐릿은 의뢰를 접수하고 관련 업무를 수행하는 조직입니다. 조직의 세부 정보 및 내부 운영 사항은 공개하지 않습니다.</p>
+ </section>
+
+ <section id="notice" class="page">
+  <div class="tag">NOTICE BOARD</div>
+  <h1>공지사항</h1>
+  <div class="notice">
+   <div class="tag">COMPLETED</div>
+   <h3>의뢰 완료 안내</h3>
+   <p>요청된 의뢰가 완료되었습니다.</p>
+   <div class="date">2026. 12. 01.</div>
+  </div>
+  <div class="notice">
+   <div class="tag">COMPLETED</div>
+   <h3>의뢰 완료 안내</h3>
+   <p>요청된 의뢰가 정상적으로 완료되었습니다.</p>
+   <div class="date">2026. 11. 24.</div>
+  </div>
+ </section>
+
+ <section id="request" class="page">
+  <div class="tag">REQUEST</div>
+  <h1>의뢰하기</h1>
+  <form onsubmit="complete(event)">
+   <label>의뢰 종류</label>
+   <select required>
+    <option value="">선택해 주세요</option>
+    <option>일반 의뢰</option>
+    <option>기타</option>
+   </select>
+   <label>제목</label>
+   <input required placeholder="제목을 입력해 주세요">
+   <label>상세 내용</label>
+   <textarea required placeholder="내용을 입력해 주세요"></textarea>
+   <button class="submit">SUBMIT REQUEST</button>
+  </form>
+ </section>
+
+ <section id="contact" class="page">
+  <div class="tag">CONTACT</div>
+  <h1>문의하기</h1>
+  <form onsubmit="complete(event)">
+   <label>제목</label>
+   <input required placeholder="제목을 입력해 주세요">
+   <label>문의 내용</label>
+   <textarea required placeholder="내용을 입력해 주세요"></textarea>
+   <button class="submit">SUBMIT</button>
+  </form>
+ </section>
+</main>
+
+<footer>DAILY INSECURE · OFFICIAL PAGE</footer>
+
+<div id="done">
+ <strong>요청이 완료되었습니다.</strong>
+ <p>페이지를 계속 이용하실 수 있습니다.</p>
+ <button class="submit" onclick="document.getElementById('done').style.display='none'">확인</button>
+</div>
+
+<script>
+function enter(){
+ if(document.getElementById('pass').value==='Disappear'){
+  document.getElementById('gate').style.display='none';
+ }else{
+  document.getElementById('error').textContent='비밀번호가 올바르지 않습니다.';
+ }
+}
+document.getElementById('pass').addEventListener('keydown',e=>{
+ if(e.key==='Enter')enter();
+});
+function show(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo(0,0);
+}
+function complete(e){
+ e.preventDefault();
+ e.target.reset();
+ document.getElementById('done').style.display='flex';
+}
+</script>
+</body>
+</html>
