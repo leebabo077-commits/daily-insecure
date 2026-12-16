@@ -52,17 +52,31 @@ h1{font-size:clamp(36px,8vw,64px);margin:0 0 20px}
 h2{font-size:25px}
 h3{font-size:18px}
 p{line-height:1.9;color:#b5b4c1}
+
+/* 홈 화면 */
+.home-content{
+ text-align:center;
+ padding:25px 0;
+}
 .welcome{
- font-size:clamp(28px,7vw,46px);
- letter-spacing:5px;color:#b99aff;margin-bottom:8px;
+ font-size:clamp(38px,9vw,54px);
+ font-weight:750;
+ letter-spacing:2px;
+ color:#b99aff;
+ margin-bottom:22px;
 }
 .home-logo{
- font-size:clamp(28px,6vw,40px);
- margin:0 0 48px;
+ display:inline-block;
+ font-size:clamp(27px,6vw,38px);
+ font-weight:500;
+ letter-spacing:-1px;
+ margin:0 0 24px;
 }
+.home-content>p{margin-top:0}
+
 .intro{
  border-left:2px solid #a879ff;padding:15px 20px;
- color:#aaaaba;line-height:1.9;
+ color:#aaaaba;line-height:1.9;text-align:left;
 }
 .notice{
  border-bottom:1px solid #292b39;padding:22px 0;
@@ -126,9 +140,11 @@ footer{
 <main>
 
 <section id="home" class="page active">
- <div class="welcome">WELCOME.</div>
- <h1 class="logo home-logo">Daily Insecure</h1>
- <p>공식 안내 페이지입니다.</p>
+ <div class="home-content">
+  <div class="welcome">WELCOME.</div>
+  <div class="logo home-logo">Daily Insecure</div>
+  <p>공식 안내 페이지입니다.</p>
+ </div>
  <div class="intro">
   의뢰 및 조직 관련 안내는 각 메뉴에서 확인하실 수 있습니다.
  </div>
@@ -140,9 +156,6 @@ footer{
  <p>차마 실행에 옮기지 못했던 생각들, 오랫동안 해결되지 않은 문제들. 데일리 인시큐릿은 이러한 의뢰를 검토하고 수행합니다.</p>
  <p>매일 당신을 괴롭히던 불안함을 덜어드리겠습니다.</p>
  <p>기타 문의 사항은 문의하기를 이용해 주시기 바랍니다.</p>
- <div class="intro">
-  조직의 세부 정보 및 내부 운영 사항은 공개하지 않습니다.
- </div>
 </section>
 
 <section id="notice" class="page">
@@ -332,7 +345,6 @@ footer{
   <p>별도 문의 바랍니다.</p>
  </div>
  <p class="help">표시된 금액은 기본 비용이며, 최종 비용은 의뢰 검토 및 협의 후 안내됩니다.</p>
- <p class="help">팬(Pan)은 본 조직에서 사용하는 화폐 단위입니다.</p>
 </section>
 
 <section id="request" class="page">
