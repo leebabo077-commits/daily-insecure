@@ -32,7 +32,41 @@ p{line-height:1.9;color:#b5b4c1}
 .home-logo{display:inline-block;font-size:clamp(27px,6vw,38px);font-weight:500;letter-spacing:-1px;margin:0 0 24px}
 .home-content>p{margin-top:0}
 .intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
-.notice{border-bottom:1px solid #292b39;padding:22px 0}
+
+/* 공지사항 디자인 */
+.notice{
+ border-bottom:1px solid #292b39;
+ padding:34px 0 40px;
+}
+.notice .tag{
+ display:block;
+ margin-bottom:22px;
+}
+.notice h3{
+ margin:0 0 25px;
+}
+.notice p{
+ margin:0 0 22px;
+}
+.notice-date{
+ color:#77798b;
+ font-size:13px;
+ margin:0 0 18px;
+}
+.notice-status{
+ display:inline-block;
+ color:#aaaaba;
+ background:#111522;
+ border:1px solid #292b39;
+ padding:7px 11px;
+ font-size:12px;
+ letter-spacing:.3px;
+ border-radius:3px;
+}
+.notice-status span{
+ color:#b99aff;
+ margin-right:8px;
+}
 .tag{font-size:11px;color:#b99aff;letter-spacing:2px}
 label{display:block;margin:22px 0 9px;color:#bdbacb}
 input,textarea,select{width:100%;padding:14px;background:#111522;color:white;border:1px solid #353748;outline:none}
@@ -95,142 +129,7 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
 
 <section id="notice" class="page">
  <h1>공지사항</h1>
-
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 의뢰의 검토 및 진행이 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">접수 제한 안내</div>
-  <h3>공공기관 관련 의뢰 접수 안내</h3>
-  <p>현재 공공기관 관련 의뢰는 접수하고 있지 않습니다. 별도 공지가 있기 전까지 해당 의뢰의 신청이 제한됩니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 의뢰가 정상적으로 완료 처리되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">의뢰 접수 안내</div>
-  <h3>Chellion Industries 관련 의뢰 안내</h3>
-  <p>Chellion Industries 관련 의뢰를 적극적으로 접수하고 있습니다. 자세한 사항은 의뢰하기 페이지를 확인해 주시기 바랍니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 업무의 처리가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">운영 안내</div>
-  <h3>연례 정기 휴무 안내</h3>
-  <p>매년 14월 24일부터 26일까지는 조직의 연례 정기 휴무 기간입니다. 해당 기간에는 신규 의뢰 접수 및 업무 진행이 일시 중단됩니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 요청의 처리가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 업무가 완료 처리되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 의뢰의 검토 및 후속 절차가 종료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">접수 안내</div>
-  <h3>신규 의뢰 접수 안내</h3>
-  <p>신규 의뢰 접수가 진행 중입니다. 신청 전 의뢰 비용 및 접수 안내를 확인해 주시기 바랍니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 의뢰가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 업무가 정상적으로 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 업무의 진행이 종료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">접수 제한 안내</div>
-  <h3>공공기관 관련 의뢰 안내</h3>
-  <p>공공기관 관련 의뢰는 현재 접수 대상에서 제외되어 있습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>의뢰 검토 및 관련 업무가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 의뢰가 완료 처리되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 업무의 처리가 종료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">운영 안내</div>
-  <h3>의뢰 접수 및 검토 안내</h3>
-  <p>접수된 의뢰는 내용 확인 및 검토 절차를 거친 후 결과가 안내됩니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 의뢰가 정상적으로 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 요청의 처리가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>의뢰 진행 절차가 완료 처리되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 업무가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 의뢰의 처리가 종료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 요청이 완료 처리되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">접수 안내</div>
-  <h3>Chellion Industries 관련 의뢰 접수 안내</h3>
-  <p>관련 의뢰를 지속적으로 접수하고 있습니다. 신청은 의뢰하기 메뉴를 이용해 주시기 바랍니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>요청된 업무가 완료되었습니다.</p>
- </div>
- <div class="notice">
-  <div class="tag">COMPLETED</div>
-  <h3>의뢰 완료 안내</h3>
-  <p>접수된 의뢰의 진행이 완료되었습니다.</p>
- </div>
+ <div id="notice-list"></div>
 </section>
 
 <section id="fee" class="page">
@@ -308,6 +207,210 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
 </div>
 
 <script>
+const notices = [
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 의뢰의 검토 및 진행이 완료되었습니다.",
+  date:"2026. 12. 15.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"접수 제한 안내",
+  title:"공공기관 관련 의뢰 접수 안내",
+  text:"현재 공공기관 관련 의뢰는 접수하고 있지 않습니다. 별도 공지가 있기 전까지 해당 의뢰의 신청이 제한됩니다.",
+  date:"2026. 12. 12.",
+  status:"접수 상태",
+  value:"접수 제한"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 의뢰가 정상적으로 완료 처리되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"Chellion Industries 관련 의뢰 안내",
+  text:"Chellion Industries 관련 의뢰를 적극적으로 접수하고 있습니다. 자세한 사항은 의뢰하기 페이지를 확인해 주시기 바랍니다.",
+  status:"접수 상태",
+  value:"상시 접수"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 업무의 처리가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"운영 안내",
+  title:"연례 정기 휴무 안내",
+  text:"매년 14월 24일부터 26일까지는 조직의 연례 정기 휴무 기간입니다. 해당 기간에는 신규 의뢰 접수 및 업무 진행이 일시 중단됩니다.",
+  status:"안내 구분",
+  value:"정기 공지"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 요청의 처리가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 업무가 완료 처리되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 의뢰의 검토 및 후속 절차가 종료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"접수 안내",
+  title:"신규 의뢰 접수 안내",
+  text:"신규 의뢰 접수가 진행 중입니다. 신청 전 의뢰 비용 및 접수 안내를 확인해 주시기 바랍니다.",
+  status:"접수 상태",
+  value:"접수 중"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 의뢰가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 업무가 정상적으로 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 업무의 진행이 종료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"접수 제한 안내",
+  title:"공공기관 관련 의뢰 안내",
+  text:"공공기관 관련 의뢰는 현재 접수 대상에서 제외되어 있습니다.",
+  status:"접수 상태",
+  value:"접수 제한"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"의뢰 검토 및 관련 업무가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 의뢰가 완료 처리되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 업무의 처리가 종료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"운영 안내",
+  title:"의뢰 접수 및 검토 안내",
+  text:"접수된 의뢰는 내용 확인 및 검토 절차를 거친 후 결과가 안내됩니다.",
+  status:"안내 구분",
+  value:"운영 안내"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 의뢰가 정상적으로 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 요청의 처리가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"의뢰 진행 절차가 완료 처리되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 업무가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 의뢰의 처리가 종료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 요청이 완료 처리되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"접수 안내",
+  title:"Chellion Industries 관련 의뢰 접수 안내",
+  text:"관련 의뢰를 지속적으로 접수하고 있습니다. 신청은 의뢰하기 메뉴를 이용해 주시기 바랍니다.",
+  status:"접수 상태",
+  value:"상시 접수"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"요청된 업무가 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ },
+ {
+  tag:"COMPLETED",
+  title:"의뢰 완료 안내",
+  text:"접수된 의뢰의 진행이 완료되었습니다.",
+  status:"처리 상태",
+  value:"완료"
+ }
+];
+
+document.getElementById('notice-list').innerHTML = notices.map(n => `
+ <article class="notice">
+  <div class="tag">${n.tag}</div>
+  <h3>${n.title}</h3>
+  <p>${n.text}</p>
+  ${n.date ? `<div class="notice-date">${n.date}</div>` : ""}
+  <div class="notice-status"><span>${n.status}</span> | ${n.value}</div>
+ </article>
+`).join("");
+
 function enter(){
  if(document.getElementById('pass').value==='Disappear'){
   document.getElementById('gate').style.display='none';
