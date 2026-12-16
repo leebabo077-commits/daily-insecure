@@ -7,43 +7,18 @@
 <title>Daily Insecure</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;background:#080a12;color:#e8e7ed;
- font-family:Arial,"Noto Sans KR",sans-serif;
-}
+body{margin:0;background:#080a12;color:#e8e7ed;font-family:Arial,"Noto Sans KR",sans-serif}
 :root{--purple:#a879ff;--muted:#9293a5}
 button,input,textarea,select{font:inherit}
 button{cursor:pointer}
-#gate{
- position:fixed;inset:0;background:#080a12;
- display:flex;align-items:center;justify-content:center;
- flex-direction:column;z-index:10;padding:24px;
-}
-.logo{
- font-size:clamp(30px,7vw,46px);font-weight:800;
- letter-spacing:-2px;
- background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);
- color:transparent;background-clip:text;
-}
-#gate input{
- margin-top:35px;width:min(320px,90%);
- padding:15px;background:#111522;border:1px solid #38394c;
- color:white;text-align:center;outline:none;
-}
-#gate button,.submit{
- margin-top:12px;padding:13px 28px;
- background:#a879ff;color:#100d19;border:0;font-weight:bold;
-}
+#gate{position:fixed;inset:0;background:#080a12;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:10;padding:24px}
+.logo{font-size:clamp(30px,7vw,46px);font-weight:800;letter-spacing:-2px;background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);color:transparent;background-clip:text}
+#gate input{margin-top:35px;width:min(320px,90%);padding:15px;background:#111522;border:1px solid #38394c;color:white;text-align:center;outline:none}
+#gate button,.submit{margin-top:12px;padding:13px 28px;background:#a879ff;color:#100d19;border:0;font-weight:bold}
 #gate small{color:#d98a9a;margin-top:12px}
-header{
- border-bottom:1px solid #292b39;padding:22px 6%;
- display:flex;justify-content:flex-end;align-items:center;
- gap:15px;flex-wrap:wrap;
-}
+header{border-bottom:1px solid #292b39;padding:22px 6%;display:flex;justify-content:flex-end;align-items:center;gap:15px;flex-wrap:wrap}
 nav{display:flex;gap:20px;flex-wrap:wrap}
-nav button{
- background:none;border:0;color:#aaaaba;font-size:14px;
-}
+nav button{background:none;border:0;color:#aaaaba;font-size:14px}
 nav button:hover{color:white}
 main{max-width:900px;margin:auto;padding:65px 24px;min-height:70vh}
 .page{display:none}
@@ -52,62 +27,22 @@ h1{font-size:clamp(36px,8vw,64px);margin:0 0 20px}
 h2{font-size:25px}
 h3{font-size:18px}
 p{line-height:1.9;color:#b5b4c1}
-
-/* 홈 화면 */
-.home-content{
- text-align:center;
- padding:25px 0;
-}
-.welcome{
- font-size:clamp(38px,9vw,54px);
- font-weight:750;
- letter-spacing:2px;
- color:#b99aff;
- margin-bottom:22px;
-}
-.home-logo{
- display:inline-block;
- font-size:clamp(27px,6vw,38px);
- font-weight:500;
- letter-spacing:-1px;
- margin:0 0 24px;
-}
+.home-content{text-align:center;padding:25px 0}
+.welcome{font-size:clamp(38px,9vw,54px);font-weight:750;letter-spacing:2px;color:#b99aff;margin-bottom:22px}
+.home-logo{display:inline-block;font-size:clamp(27px,6vw,38px);font-weight:500;letter-spacing:-1px;margin:0 0 24px}
 .home-content>p{margin-top:0}
-
-.intro{
- border-left:2px solid #a879ff;padding:15px 20px;
- color:#aaaaba;line-height:1.9;text-align:left;
-}
-.notice{
- border-bottom:1px solid #292b39;padding:22px 0;
-}
+.intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
+.notice{border-bottom:1px solid #292b39;padding:22px 0}
 .tag{font-size:11px;color:#b99aff;letter-spacing:2px}
-.date{font-size:12px;color:#77798b}
 label{display:block;margin:22px 0 9px;color:#bdbacb}
-input,textarea,select{
- width:100%;padding:14px;background:#111522;
- color:white;border:1px solid #353748;outline:none;
-}
+input,textarea,select{width:100%;padding:14px;background:#111522;color:white;border:1px solid #353748;outline:none}
 textarea{min-height:130px;resize:vertical}
 input[type="date"],input[type="time"]{color-scheme:dark}
-.help{
- color:#9293a5;font-size:13px;line-height:1.8;
- margin:8px 0;
-}
-.fee{
- border:1px solid #292b39;padding:22px;margin:18px 0;
- background:#0c0f19;
-}
+.help{color:#9293a5;font-size:13px;line-height:1.8;margin:8px 0}
+.fee{border:1px solid #292b39;padding:22px;margin:18px 0;background:#0c0f19}
 .fee strong{font-size:23px;color:#e8e7ed}
-footer{
- border-top:1px solid #292b39;padding:25px;
- text-align:center;color:#666879;font-size:12px;
-}
-#done{
- display:none;position:fixed;inset:0;background:#080a12ee;
- z-index:20;align-items:center;justify-content:center;
- flex-direction:column;text-align:center;padding:20px;
-}
+footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879;font-size:12px}
+#done{display:none;position:fixed;inset:0;background:#080a12ee;z-index:20;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px}
 #done strong{font-size:25px;color:#c7a5ff}
 @media(max-width:560px){
  header{justify-content:flex-start}
@@ -165,196 +100,166 @@ footer{
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 의뢰의 검토 및 진행이 완료되었습니다.</p>
-  <div class="date">2026. 12. 15.</div>
  </div>
  <div class="notice">
   <div class="tag">접수 제한 안내</div>
   <h3>공공기관 관련 의뢰 접수 안내</h3>
   <p>현재 공공기관 관련 의뢰는 접수하고 있지 않습니다. 별도 공지가 있기 전까지 해당 의뢰의 신청이 제한됩니다.</p>
-  <div class="date">2026. 12. 12.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 의뢰가 정상적으로 완료 처리되었습니다.</p>
-  <div class="date">2026. 12. 10.</div>
  </div>
  <div class="notice">
   <div class="tag">의뢰 접수 안내</div>
   <h3>Chellion Industries 관련 의뢰 안내</h3>
   <p>Chellion Industries 관련 의뢰를 적극적으로 접수하고 있습니다. 자세한 사항은 의뢰하기 페이지를 확인해 주시기 바랍니다.</p>
-  <div class="date">2026. 12. 08.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 업무의 처리가 완료되었습니다.</p>
-  <div class="date">2026. 12. 05.</div>
  </div>
  <div class="notice">
   <div class="tag">운영 안내</div>
   <h3>연례 정기 휴무 안내</h3>
   <p>매년 14월 24일부터 26일까지는 조직의 연례 정기 휴무 기간입니다. 해당 기간에는 신규 의뢰 접수 및 업무 진행이 일시 중단됩니다.</p>
-  <div class="date">2026. 12. 01.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 요청의 처리가 완료되었습니다.</p>
-  <div class="date">2026. 11. 28.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 업무가 완료 처리되었습니다.</p>
-  <div class="date">2026. 11. 25.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 의뢰의 검토 및 후속 절차가 종료되었습니다.</p>
-  <div class="date">2026. 11. 21.</div>
  </div>
  <div class="notice">
   <div class="tag">접수 안내</div>
   <h3>신규 의뢰 접수 안내</h3>
   <p>신규 의뢰 접수가 진행 중입니다. 신청 전 의뢰 비용 및 접수 안내를 확인해 주시기 바랍니다.</p>
-  <div class="date">2026. 11. 18.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 의뢰가 완료되었습니다.</p>
-  <div class="date">2026. 11. 15.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 업무가 정상적으로 완료되었습니다.</p>
-  <div class="date">2026. 11. 12.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 업무의 진행이 종료되었습니다.</p>
-  <div class="date">2026. 11. 09.</div>
  </div>
  <div class="notice">
   <div class="tag">접수 제한 안내</div>
   <h3>공공기관 관련 의뢰 안내</h3>
   <p>공공기관 관련 의뢰는 현재 접수 대상에서 제외되어 있습니다.</p>
-  <div class="date">2026. 11. 06.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>의뢰 검토 및 관련 업무가 완료되었습니다.</p>
-  <div class="date">2026. 11. 03.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 의뢰가 완료 처리되었습니다.</p>
-  <div class="date">2026. 10. 30.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 업무의 처리가 종료되었습니다.</p>
-  <div class="date">2026. 10. 27.</div>
  </div>
  <div class="notice">
   <div class="tag">운영 안내</div>
   <h3>의뢰 접수 및 검토 안내</h3>
   <p>접수된 의뢰는 내용 확인 및 검토 절차를 거친 후 결과가 안내됩니다.</p>
-  <div class="date">2026. 10. 24.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 의뢰가 정상적으로 완료되었습니다.</p>
-  <div class="date">2026. 10. 20.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 요청의 처리가 완료되었습니다.</p>
-  <div class="date">2026. 10. 17.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>의뢰 진행 절차가 완료 처리되었습니다.</p>
-  <div class="date">2026. 10. 14.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 업무가 완료되었습니다.</p>
-  <div class="date">2026. 10. 11.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 의뢰의 처리가 종료되었습니다.</p>
-  <div class="date">2026. 10. 08.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 요청이 완료 처리되었습니다.</p>
-  <div class="date">2026. 10. 05.</div>
  </div>
  <div class="notice">
   <div class="tag">접수 안내</div>
   <h3>Chellion Industries 관련 의뢰 접수 안내</h3>
   <p>관련 의뢰를 지속적으로 접수하고 있습니다. 신청은 의뢰하기 메뉴를 이용해 주시기 바랍니다.</p>
-  <div class="date">2026. 10. 02.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>요청된 업무가 완료되었습니다.</p>
-  <div class="date">2026. 09. 29.</div>
  </div>
  <div class="notice">
   <div class="tag">COMPLETED</div>
   <h3>의뢰 완료 안내</h3>
   <p>접수된 의뢰의 진행이 완료되었습니다.</p>
-  <div class="date">2026. 09. 26.</div>
  </div>
 </section>
 
 <section id="fee" class="page">
  <h1>의뢰 비용 안내</h1>
  <p>의뢰 종류에 따른 기본 비용 안내입니다.</p>
-
  <div class="fee">
   <div class="tag">STANDARD REQUEST</div>
   <h2>일반 의뢰</h2>
-  <strong>최소 5,000,000 팬</strong>
+  <strong>별도 안내</strong>
  </div>
  <div class="fee">
   <div class="tag">SPECIAL REQUEST</div>
   <h2>특별 의뢰</h2>
-  <strong>최소 20,000,000 팬</strong>
+  <strong>별도 안내</strong>
  </div>
  <div class="fee">
   <div class="tag">OTHER</div>
   <h2>기타 의뢰</h2>
   <p>별도 문의 바랍니다.</p>
  </div>
- <p class="help">표시된 금액은 기본 비용이며, 최종 비용은 의뢰 검토 및 협의 후 안내됩니다.</p>
+ <p class="help">최종 비용은 의뢰 내용 확인 및 협의 후 안내됩니다.</p>
 </section>
 
 <section id="request" class="page">
  <h1>의뢰하기</h1>
-
  <div class="intro">
   의뢰 비용은 내용 및 검토 결과에 따라 책정됩니다.<br>
   접수 후 개별적으로 비용을 안내하며, 협의가 완료된 의뢰에 한해 진행됩니다.
  </div>
-
  <form onsubmit="complete(event)">
   <label>의뢰 종류</label>
   <select required>
@@ -363,26 +268,19 @@ footer{
    <option>특별 의뢰</option>
    <option>기타</option>
   </select>
-
   <label>제목</label>
   <input required placeholder="제목을 입력해 주세요">
-
   <label>상세 내용</label>
   <textarea required placeholder="내용을 입력해 주세요"></textarea>
-
   <label>희망 예산 (팬)</label>
   <input type="number" min="0" placeholder="희망 예산을 입력해 주세요">
   <p class="help">희망 예산은 선택 항목이며, 최종 비용은 별도 협의됩니다.</p>
-
   <label>희망 시행 날짜</label>
   <input type="date">
-
   <label>희망 시행 시간</label>
   <input type="time">
-
   <label>일정 관련 요청 사항</label>
   <textarea placeholder="일정에 관한 추가 요청 사항이 있다면 입력해 주세요."></textarea>
-
   <p class="help">희망 일시는 요청 사항이며, 실제 일정은 검토 및 협의 후 확정됩니다.</p>
   <button class="submit">SUBMIT REQUEST</button>
  </form>
