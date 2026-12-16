@@ -18,40 +18,26 @@ button{cursor:pointer}
 #gate button,.submit{margin-top:12px;padding:13px 28px;background:#a879ff;color:#100d19;border:0;font-weight:bold}
 #gate small{color:#d98a9a;margin-top:12px}
 
-/* HEADER */
-header{
- border-bottom:1px solid #292b39;
- padding:22px 6%;
- display:flex;
- justify-content:flex-end;
- align-items:center;
- gap:15px;
- flex-wrap:wrap;
-}
-
-nav{
- display:flex;
- gap:14px;
- flex-wrap:wrap;
-}
-
-nav button{
- background:none;
- border:0;
- color:#aaaaba;
- font-size:12px;
- padding:4px 2px;
- white-space:nowrap;
-}
+/* HEADER - 원래 설정 유지 */
+header{border-bottom:1px solid #292b39;padding:22px 6%;display:flex;justify-content:flex-end;align-items:center;gap:15px;flex-wrap:wrap}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav button{background:none;border:0;color:#aaaaba;font-size:14px}
 nav button:hover{color:white}
 
+/* PAGE TYPOGRAPHY */
 main{max-width:900px;margin:auto;padding:65px 24px;min-height:70vh}
 .page{display:none}
 .page.active{display:block}
-h1{font-size:clamp(36px,8vw,64px);margin:0 0 20px}
-h2{font-size:25px}
-h3{font-size:18px}
-p{line-height:1.9;color:#b5b4c1}
+
+h1{
+ font-size:clamp(28px,5vw,42px);
+ margin:0 0 18px;
+ font-weight:650;
+}
+
+h2{font-size:21px}
+h3{font-size:16px}
+p{font-size:14px;line-height:1.85;color:#b5b4c1}
 
 /* HOME */
 #home.active{
@@ -135,36 +121,119 @@ p{line-height:1.9;color:#b5b4c1}
  letter-spacing:2px;
 }
 
-.intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
+.intro{
+ border-left:2px solid #a879ff;
+ padding:15px 20px;
+ color:#aaaaba;
+ line-height:1.9;
+ font-size:13px;
+ text-align:left;
+}
 
-.notice{border-bottom:1px solid #292b39;padding:38px 0 42px}
-.notice .tag{display:block;margin-bottom:25px}
-.notice h3{margin:0 0 27px}
-.notice p{margin:0}
-.notice-meta{margin-top:25px;display:flex;flex-direction:column;gap:10px}
-.notice-meta div{display:flex;align-items:center;gap:10px;font-size:14px;color:#b5b4c1}
-.notice-meta span{display:inline-block;background:#191b27;padding:6px 10px;border-radius:5px;color:#e8e7ed}
+.notice{
+ border-bottom:1px solid #292b39;
+ padding:30px 0 32px;
+}
+
+.notice .tag{display:block;margin-bottom:17px}
+.notice h3{margin:0 0 17px}
+.notice p{margin:0;font-size:13px;line-height:1.8}
+
+.notice-meta{
+ margin-top:18px;
+ display:flex;
+ flex-direction:column;
+ gap:8px;
+}
+
+.notice-meta div{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ font-size:12px;
+ color:#b5b4c1;
+}
+
+.notice-meta span{
+ display:inline-block;
+ background:#191b27;
+ padding:5px 9px;
+ border-radius:5px;
+ color:#e8e7ed;
+}
+
 .tag{font-size:11px;color:#b99aff;letter-spacing:2px}
 
-label{display:block;margin:22px 0 9px;color:#bdbacb}
-input,textarea,select{width:100%;padding:14px;background:#111522;color:white;border:1px solid #353748;outline:none}
-textarea{min-height:130px;resize:vertical}
+label{
+ display:block;
+ margin:18px 0 8px;
+ color:#bdbacb;
+ font-size:13px;
+}
+
+input,textarea,select{
+ width:100%;
+ padding:12px;
+ background:#111522;
+ color:white;
+ border:1px solid #353748;
+ outline:none;
+ font-size:13px;
+}
+
+textarea{min-height:115px;resize:vertical}
 input[type="date"],input[type="time"]{color-scheme:dark}
-.help{color:#9293a5;font-size:13px;line-height:1.8;margin:8px 0}
 
-.fee{border:1px solid #292b39;padding:22px;margin:18px 0;background:#0c0f19}
-.fee strong{font-size:23px;color:#e8e7ed}
+.help{
+ color:#9293a5;
+ font-size:12px;
+ line-height:1.8;
+ margin:8px 0;
+}
 
-footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879;font-size:12px}
+.fee{
+ border:1px solid #292b39;
+ padding:20px;
+ margin:15px 0;
+ background:#0c0f19;
+}
 
-#done{display:none;position:fixed;inset:0;background:#080a12ee;z-index:20;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px}
-#done strong{font-size:25px;color:#c7a5ff}
+.fee h2{margin:12px 0}
+.fee strong{font-size:19px;color:#e8e7ed}
+
+footer{
+ border-top:1px solid #292b39;
+ padding:25px;
+ text-align:center;
+ color:#666879;
+ font-size:12px;
+}
+
+#done{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#080a12ee;
+ z-index:20;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ text-align:center;
+ padding:20px;
+}
+
+#done strong{font-size:22px;color:#c7a5ff}
 
 @media(max-width:560px){
  header{justify-content:flex-start}
- nav{gap:10px}
- nav button{font-size:12px}
+ nav{gap:17px}
+ nav button{font-size:14px}
+
  main{padding:45px 0;min-height:70vh}
+
+ h1{font-size:28px;margin-bottom:16px}
+ h2{font-size:19px}
+ h3{font-size:15px}
 
  #home.active{
   width:92%;
@@ -191,9 +260,7 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
   margin-bottom:32px;
  }
 
- .home-accent{
-  margin-bottom:32px;
- }
+ .home-accent{margin-bottom:32px}
 
  .home-description{
   font-size:14px;
@@ -205,6 +272,15 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
   margin-top:45px;
   font-size:9px;
  }
+
+ .notice{padding:25px 0 28px}
+ .notice .tag{margin-bottom:14px}
+ .notice h3{margin-bottom:14px}
+ .notice p{font-size:13px}
+ .notice-meta{margin-top:16px}
+
+ .fee{padding:17px}
+ .fee strong{font-size:18px}
 }
 </style>
 </head>
@@ -232,29 +308,19 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
 
 <section id="home" class="page active">
  <div class="home-content">
-
-  <div class="home-topline">
-   DAILY INSECURE · OFFICIAL WEBSITE
-  </div>
-
+  <div class="home-topline">DAILY INSECURE · OFFICIAL WEBSITE</div>
   <div class="welcome">WELCOME.</div>
-
   <div class="home-logo">Daily Insecure</div>
-
   <p class="home-subtitle">WELCOME TO OUR WEBSITE.</p>
-
   <div class="home-accent"></div>
-
   <p class="home-description">
    당신의 일상에 남겨진 불안함을 알고 있습니다.<br>
    의뢰 및 조직 관련 안내는 각 메뉴에서 확인하실 수 있습니다.
   </p>
-
   <div class="home-bottomline">
    <span>DAILY INSECURE</span>
    <span>OFFICIAL PAGE</span>
   </div>
-
  </div>
 </section>
 
