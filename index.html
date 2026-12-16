@@ -37,7 +37,6 @@ p{line-height:1.9;color:#b5b4c1}
 .home-content>p{margin-top:0}
 .intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
 
-/* 공지사항 */
 .notice{border-bottom:1px solid #292b39;padding:38px 0 42px}
 .notice .tag{display:block;margin-bottom:25px}
 .notice h3{margin:0 0 27px}
@@ -214,8 +213,20 @@ const notices = [
  {
   tag:"접수 제한 안내",
   title:"공공기관 관련 의뢰 접수 안내",
-  text:"현재 공공기관 관련 의뢰는 접수하고 있지 않습니다. 별도 공지가 있기 전까지 해당 의뢰의 신청이 제한됩니다.",
+  text:"현재 공공기관 관련 의뢰는 접수하고 있지 않습니다. 별도 공지가 있기 전까지 해당 의뢰의 접수가 제한됩니다.",
   status:"접수 상태",value:"접수 제한"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"신규 의뢰 접수 안내",
+  text:"신규 의뢰 접수가 정상적으로 진행되고 있습니다.",
+  status:"접수 상태",value:"접수 중"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"의뢰 신청 방법 안내",
+  text:"의뢰 신청은 홈페이지의 의뢰하기 메뉴를 이용해 주시기 바랍니다.",
+  status:"안내 구분",value:"이용 안내"
  },
  {
   tag:"COMPLETED",
@@ -230,6 +241,18 @@ const notices = [
   status:"접수 상태",value:"접수 중"
  },
  {
+  tag:"운영 안내",
+  title:"연례 정기 휴무 안내",
+  text:"매년 14월 24일부터 26일까지는 조직의 연례 정기 휴무 기간입니다. 해당 기간에는 신규 의뢰 접수 및 업무 진행이 일시 중단됩니다.",
+  status:"안내 구분",value:"정기 공지"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"의뢰 접수 확인 안내",
+  text:"접수된 의뢰는 확인 절차를 거친 후 검토가 진행됩니다. 접수 내용에 관한 문의는 문의하기 메뉴를 이용해 주시기 바랍니다.",
+  status:"접수 상태",value:"검토 예정"
+ },
+ {
   tag:"COMPLETED",
   title:"의뢰 완료 안내",
   text:"요청된 업무의 처리가 완료되었습니다.",
@@ -237,39 +260,15 @@ const notices = [
  },
  {
   tag:"운영 안내",
-  title:"연례 정기 휴무 안내",
-  text:"매년 14월 24일부터 26일까지는 조직의 연례 정기 휴무 기간입니다. 해당 기간에는 신규 의뢰 접수 및 업무 진행이 일시 중단됩니다.",
-  status:"안내 구분",value:"정기 공지"
+  title:"의뢰 검토 안내",
+  text:"접수된 의뢰는 내용 확인 및 내부 검토 절차를 거쳐 처리됩니다.",
+  status:"안내 구분",value:"운영 안내"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 요청의 처리가 완료되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"요청된 업무가 완료 처리되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 의뢰의 검토 및 후속 절차가 종료되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
-  tag:"접수 안내",
+  tag:"의뢰 접수 안내",
   title:"신규 의뢰 접수 안내",
-  text:"신규 의뢰 접수가 진행 중입니다. 신청 전 의뢰 비용 및 접수 안내를 확인해 주시기 바랍니다.",
+  text:"현재 신규 의뢰 접수가 가능합니다. 신청 전 의뢰 비용 및 관련 안내를 확인해 주시기 바랍니다.",
   status:"접수 상태",value:"접수 중"
- },
- {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"요청된 의뢰가 완료되었습니다.",
-  status:"처리 상태",value:"완료"
  },
  {
   tag:"COMPLETED",
@@ -278,16 +277,16 @@ const notices = [
   status:"처리 상태",value:"완료"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"요청된 업무의 진행이 종료되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
   tag:"접수 제한 안내",
   title:"공공기관 관련 의뢰 안내",
-  text:"공공기관 관련 의뢰는 현재 접수 대상에서 제외되어 있습니다.",
+  text:"공공기관 관련 의뢰는 현재 접수 대상에서 제외되어 있습니다. 별도 공지가 있기 전까지 해당 의뢰의 접수가 제한됩니다.",
   status:"접수 상태",value:"접수 제한"
+ },
+ {
+  tag:"이용 안내",
+  title:"홈페이지 이용 안내",
+  text:"조직 및 의뢰에 관한 기본 정보는 홈페이지의 각 메뉴에서 확인하실 수 있습니다.",
+  status:"안내 구분",value:"이용 안내"
  },
  {
   tag:"COMPLETED",
@@ -296,28 +295,40 @@ const notices = [
   status:"처리 상태",value:"완료"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 의뢰가 완료 처리되었습니다.",
-  status:"처리 상태",value:"완료"
+  tag:"의뢰 접수 안내",
+  title:"의뢰 신청 관련 안내",
+  text:"의뢰 신청 시 제목과 상세 내용을 정확하게 작성해 주시기 바랍니다.",
+  status:"안내 구분",value:"신청 안내"
  },
  {
   tag:"COMPLETED",
   title:"의뢰 완료 안내",
-  text:"요청된 업무의 처리가 종료되었습니다.",
+  text:"접수된 의뢰의 진행이 완료되었습니다.",
   status:"처리 상태",value:"완료"
  },
  {
   tag:"운영 안내",
-  title:"의뢰 접수 및 검토 안내",
-  text:"접수된 의뢰는 내용 확인 및 검토 절차를 거친 후 결과가 안내됩니다.",
+  title:"문의 사항 안내",
+  text:"홈페이지 이용 및 조직 관련 문의 사항은 문의하기 메뉴를 통해 확인하실 수 있습니다.",
   status:"안내 구분",value:"운영 안내"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"Chellion Industries 관련 의뢰 접수 안내",
+  text:"Chellion Industries 관련 의뢰는 적극적으로 접수 받고 있습니다. 의뢰하기 페이지에서 의뢰 바랍니다.",
+  status:"접수 상태",value:"접수 중"
  },
  {
   tag:"COMPLETED",
   title:"의뢰 완료 안내",
-  text:"요청된 의뢰가 정상적으로 완료되었습니다.",
+  text:"요청된 업무의 진행이 종료되었습니다.",
   status:"처리 상태",value:"완료"
+ },
+ {
+  tag:"의뢰 접수 안내",
+  title:"신규 의뢰 접수 안내",
+  text:"신규 의뢰 접수가 정상적으로 진행되고 있습니다. 자세한 신청 방법은 의뢰하기 페이지를 확인해 주시기 바랍니다.",
+  status:"접수 상태",value:"접수 중"
  },
  {
   tag:"COMPLETED",
@@ -326,16 +337,16 @@ const notices = [
   status:"처리 상태",value:"완료"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"의뢰 진행 절차가 완료 처리되었습니다.",
-  status:"처리 상태",value:"완료"
+  tag:"운영 안내",
+  title:"의뢰 관련 안내",
+  text:"의뢰 내용에 따라 추가 확인이 필요할 수 있으며, 관련 사항은 별도로 안내됩니다.",
+  status:"안내 구분",value:"운영 안내"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 업무가 완료되었습니다.",
-  status:"처리 상태",value:"완료"
+  tag:"의뢰 접수 안내",
+  title:"의뢰 신청 방법 안내",
+  text:"홈페이지 상단의 의뢰하기 메뉴에서 신청 내용을 작성하실 수 있습니다.",
+  status:"안내 구분",value:"이용 안내"
  },
  {
   tag:"COMPLETED",
@@ -344,27 +355,15 @@ const notices = [
   status:"처리 상태",value:"완료"
  },
  {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 요청이 완료 처리되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
-  tag:"접수 안내",
-  title:"Chellion Industries 관련 의뢰 접수 안내",
-  text:"Chellion Industries 관련 의뢰는 적극적으로 접수 받고 있습니다. 의뢰하기 페이지에서 의뢰 바랍니다.",
+  tag:"의뢰 접수 안내",
+  title:"신규 의뢰 접수 안내",
+  text:"현재 신규 의뢰를 접수하고 있습니다. 신청 전 안내 사항을 확인해 주시기 바랍니다.",
   status:"접수 상태",value:"접수 중"
  },
  {
   tag:"COMPLETED",
   title:"의뢰 완료 안내",
-  text:"요청된 업무가 완료되었습니다.",
-  status:"처리 상태",value:"완료"
- },
- {
-  tag:"COMPLETED",
-  title:"의뢰 완료 안내",
-  text:"접수된 의뢰의 진행이 완료되었습니다.",
+  text:"접수된 업무가 완료되었습니다.",
   status:"처리 상태",value:"완료"
  }
 ];
