@@ -13,7 +13,7 @@ button,input,textarea,select{font:inherit}
 button{cursor:pointer}
 
 #gate{position:fixed;inset:0;background:#080a12;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:10;padding:24px}
-.logo{font-size:clamp(30px,7vw,46px);font-weight:800;letter-spacing:-2px;background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);color:transparent;background-clip:text}
+.logo{font-size:clamp(30px,7vw,46px);font-weight:800;letter-spacing:-2px;background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);color:transparent;background-clip:text;-webkit-background-clip:text}
 #gate input{margin-top:35px;width:min(320px,90%);padding:15px;background:#111522;border:1px solid #38394c;color:white;text-align:center;outline:none}
 #gate button,.submit{margin-top:12px;padding:13px 28px;background:#a879ff;color:#100d19;border:0;font-weight:bold}
 #gate small{color:#d98a9a;margin-top:12px}
@@ -31,10 +31,87 @@ h2{font-size:25px}
 h3{font-size:18px}
 p{line-height:1.9;color:#b5b4c1}
 
-.home-content{text-align:center;padding:25px 0}
-.welcome{font-size:clamp(38px,9vw,54px);font-weight:750;letter-spacing:2px;color:#b99aff;margin-bottom:22px}
-.home-logo{display:inline-block;font-size:clamp(27px,6vw,38px);font-weight:500;letter-spacing:-1px;margin:0 0 24px}
-.home-content>p{margin-top:0}
+/* HOME */
+.home-content{
+ text-align:center;
+ padding:35px 0 30px;
+}
+
+.home-topline,.home-bottomline{
+ display:flex;
+ align-items:center;
+ gap:16px;
+ color:#9293a5;
+ font-size:11px;
+ letter-spacing:2px;
+}
+
+.home-topline:after,.home-bottomline:before{
+ content:"";
+ height:1px;
+ flex:1;
+ background:linear-gradient(90deg,#38334e,#a879ff);
+}
+
+.home-topline{
+ margin-bottom:55px;
+}
+
+.welcome{
+ font-size:clamp(48px,11vw,70px);
+ font-weight:750;
+ letter-spacing:2px;
+ color:#b99aff;
+ margin-bottom:32px;
+}
+
+.home-logo{
+ display:inline-block;
+ font-size:clamp(30px,7vw,43px);
+ font-weight:600;
+ letter-spacing:-1px;
+ margin:0 0 25px;
+ background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+}
+
+.home-subtitle{
+ font-size:11px;
+ letter-spacing:3px;
+ color:#9293a5;
+ margin:0 0 38px;
+}
+
+.home-accent{
+ width:75px;
+ height:1px;
+ background:#a879ff;
+ margin:0 auto 32px;
+}
+
+.home-description{
+ color:#aaaaba;
+ font-size:14px;
+ line-height:2.2;
+ letter-spacing:.2px;
+ margin:0;
+}
+
+.home-bottomline{
+ margin-top:45px;
+ justify-content:space-between;
+}
+
+.home-bottomline:before{
+ background:linear-gradient(90deg,#a879ff,#38334e);
+}
+
+.home-bottomline span:last-child{
+ white-space:nowrap;
+}
+
 .intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
 
 .notice{border-bottom:1px solid #292b39;padding:38px 0 42px}
@@ -65,6 +142,10 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
  nav{gap:17px}
  nav button{font-size:14px}
  main{padding:55px 24px;min-height:70vh}
+ .home-content{padding:25px 0}
+ .home-topline{margin-bottom:45px}
+ .welcome{margin-bottom:27px}
+ .home-bottomline{margin-top:38px}
 }
 </style>
 </head>
@@ -92,12 +173,29 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
 
 <section id="home" class="page active">
  <div class="home-content">
+
+  <div class="home-topline">
+   <span>DAILY INSECURE · OFFICIAL WEBSITE</span>
+  </div>
+
   <div class="welcome">WELCOME.</div>
-  <div class="logo home-logo">Daily Insecure</div>
-  <p>공식 안내 페이지입니다.</p>
- </div>
- <div class="intro">
-  의뢰 및 조직 관련 안내는 각 메뉴에서 확인하실 수 있습니다.
+
+  <div class="home-logo">Daily Insecure</div>
+
+  <p class="home-subtitle">WELCOME TO OUR WEBSITE.</p>
+
+  <div class="home-accent"></div>
+
+  <p class="home-description">
+   당신의 일상에 남겨진 불안함을 알고 있습니다.<br>
+   필요한 안내는 이곳에서 확인하실 수 있습니다.
+  </p>
+
+  <div class="home-bottomline">
+   <span>DAILY INSECURE</span>
+   <span>OFFICIAL PAGE</span>
+  </div>
+
  </div>
 </section>
 
