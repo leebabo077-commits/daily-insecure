@@ -32,45 +32,46 @@ h3{font-size:18px}
 p{line-height:1.9;color:#b5b4c1}
 
 /* HOME */
+#home.active{
+ display:block;
+ width:calc(100vw - 9%);
+ max-width:1200px;
+ margin-left:50%;
+ transform:translateX(-50%);
+ border:1px solid #292b39;
+ border-radius:5px;
+ padding:30px 36px 28px;
+ background:#080a12;
+}
+
 .home-content{
- text-align:center;
- padding:35px 0 30px;
-}
-
-.home-topline,.home-bottomline{
- display:flex;
- align-items:center;
- gap:16px;
- color:#9293a5;
- font-size:11px;
- letter-spacing:2px;
-}
-
-.home-topline:after,.home-bottomline:before{
- content:"";
- height:1px;
- flex:1;
- background:linear-gradient(90deg,#38334e,#a879ff);
+ text-align:left;
+ padding:0;
 }
 
 .home-topline{
- margin-bottom:55px;
+ font-size:clamp(17px,3vw,32px);
+ font-weight:600;
+ letter-spacing:.5px;
+ color:#aaaaba;
+ padding-bottom:70px;
+ border-bottom:1px solid #555564;
 }
 
 .welcome{
- font-size:clamp(48px,11vw,70px);
+ font-size:clamp(42px,6vw,68px);
  font-weight:750;
- letter-spacing:2px;
+ letter-spacing:1px;
  color:#b99aff;
- margin-bottom:32px;
+ margin:160px 0 45px;
 }
 
 .home-logo{
  display:inline-block;
- font-size:clamp(30px,7vw,43px);
+ font-size:clamp(32px,5vw,48px);
  font-weight:600;
  letter-spacing:-1px;
- margin:0 0 25px;
+ margin:0 0 42px;
  background:linear-gradient(100deg,#ffe45e,#ff8cba,#a879ff);
  -webkit-background-clip:text;
  background-clip:text;
@@ -78,38 +79,38 @@ p{line-height:1.9;color:#b5b4c1}
 }
 
 .home-subtitle{
- font-size:11px;
- letter-spacing:3px;
+ font-size:clamp(17px,3vw,30px);
  color:#9293a5;
- margin:0 0 38px;
+ letter-spacing:.3px;
+ margin:0 0 58px;
 }
 
 .home-accent{
- width:75px;
- height:1px;
+ width:100%;
+ height:2px;
  background:#a879ff;
- margin:0 auto 32px;
+ margin:0 0 55px;
 }
 
 .home-description{
- color:#aaaaba;
- font-size:14px;
+ color:#b5b4c1;
+ font-size:clamp(17px,3vw,34px);
  line-height:2.2;
- letter-spacing:.2px;
+ letter-spacing:0;
  margin:0;
 }
 
 .home-bottomline{
- margin-top:45px;
+ display:flex;
  justify-content:space-between;
-}
-
-.home-bottomline:before{
- background:linear-gradient(90deg,#a879ff,#38334e);
-}
-
-.home-bottomline span:last-child{
- white-space:nowrap;
+ align-items:center;
+ gap:15px;
+ margin-top:75px;
+ padding-top:20px;
+ border-top:1px solid #292b39;
+ color:#77788a;
+ font-size:12px;
+ letter-spacing:2px;
 }
 
 .intro{border-left:2px solid #a879ff;padding:15px 20px;color:#aaaaba;line-height:1.9;text-align:left}
@@ -141,11 +142,47 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
  header{justify-content:flex-start}
  nav{gap:17px}
  nav button{font-size:14px}
- main{padding:55px 24px;min-height:70vh}
- .home-content{padding:25px 0}
- .home-topline{margin-bottom:45px}
- .welcome{margin-bottom:27px}
- .home-bottomline{margin-top:38px}
+ main{padding:45px 0;min-height:70vh}
+
+ #home.active{
+  width:92%;
+  padding:25px 22px;
+ }
+
+ .home-topline{
+  font-size:15px;
+  padding-bottom:45px;
+ }
+
+ .welcome{
+  font-size:44px;
+  margin:105px 0 35px;
+ }
+
+ .home-logo{
+  font-size:34px;
+  margin-bottom:32px;
+ }
+
+ .home-subtitle{
+  font-size:17px;
+  margin-bottom:42px;
+ }
+
+ .home-accent{
+  margin-bottom:38px;
+ }
+
+ .home-description{
+  font-size:18px;
+  line-height:2.1;
+  word-break:keep-all;
+ }
+
+ .home-bottomline{
+  margin-top:55px;
+  font-size:10px;
+ }
 }
 </style>
 </head>
@@ -175,7 +212,7 @@ footer{border-top:1px solid #292b39;padding:25px;text-align:center;color:#666879
  <div class="home-content">
 
   <div class="home-topline">
-   <span>DAILY INSECURE · OFFICIAL WEBSITE</span>
+   DAILY INSECURE · OFFICIAL WEBSITE
   </div>
 
   <div class="welcome">WELCOME.</div>
